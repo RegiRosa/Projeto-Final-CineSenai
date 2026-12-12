@@ -1,4 +1,4 @@
-# 🎬 CineSenai
+# 🎬 Projeto-Final-CineSenai
 
 ### Sistema de Gerenciamento de Cinema e Reserva de Ingressos
 
