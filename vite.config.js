@@ -7,7 +7,7 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api': {
-        target: 'http://localhost:8080', // mock-server; na integração, troque pela URL do back-end
+        target: 'http://api-agata-dotnet-hcf5accrbxd2eye0.chilecentral-01.azurewebsites.net/swagger/index.html', // mock-server; na integração, troque pela URL do back-end
         changeOrigin: true,
         secure: false
       }
