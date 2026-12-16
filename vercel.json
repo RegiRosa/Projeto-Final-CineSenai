@@ -3,7 +3,7 @@
     "rewrites": [
         {
             "source": "/api/:path*",
-            "destination": "http://api-agata-dotnet-hcf5accrbxd2eye0.chilecentral-01.azurewebsites.net/swagger/index.html"
+            "destination": "https://cinesenai-api.onrender.com/api/:path*"
         },
         {
             "source": "/(.*)",
